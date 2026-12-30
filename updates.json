@@ -8,5 +8,15 @@
 		"requires": "6.6",
 		"requires_php": "8.1",
 		"tested": "7.2"
+	},
+	"stable": {
+		"version": "0.2.0",
+		"package": "https://github.com/marcofrigeri/myaccount-advanced-releases/releases/download/v0.2.0/myaccount-advanced-v0.2.0.zip",
+		"signature": "wwlJ95rEzzvGCblqGEmmHJBKqDDhPi4l25I6n83JuWPCvOWCPlBBILCqlPJK9tPbhL/ps5lsmubDr41qtbg3Bg==",
+		"notes": "* The plugin is now in English, with an Italian translation.\n* Updates no longer need an access code.\n* New option to delete all data when the plugin is deleted.\n* Removed the protection of Stripe and PayPal keys: payments are handled by their own plugins.",
+		"date": "2026-12-30",
+		"requires": "6.6",
+		"requires_php": "8.1",
+		"tested": "7.2"
 	}
 }
